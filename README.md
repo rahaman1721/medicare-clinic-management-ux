@@ -1,0 +1,102 @@
+# 🏥 MediCare — Next-Gen Clinic & Healthcare Operations SaaS
+
+<div align="center">
+
+### **End-to-End Product Design, Electronic Health Record (EHR) Workflows & Clinical Operations System**
+
+[![Figma](https://img.shields.io/badge/Figma-Design_System-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://figma.com)
+[![Role](https://img.shields.io/badge/Role-Lead_UI%2FUX_Designer-007ACC?style=for-the-badge)](https://rahaman1721.framer.website)
+[![Domain](https://img.shields.io/badge/Domain-Healthcare_SaaS-10B981?style=for-the-badge)](https://rahaman1721.framer.website)
+[![Accessibility](https://img.shields.io/badge/Accessibility-WCAG_2.2_AA-6366F1?style=for-the-badge)](https://rahaman1721.framer.website)
+
+<br/>
+
+Designed by **[Obaidhur Rahaman](https://rahaman1721.framer.website)** · Full Stack Developer & UI/UX Designer  
+*Bridging clinical efficiency, zero-cognitive-overload data visualization, and HIPAA-compliant healthcare workflows.*
+
+</div>
+
+---
+
+## 📌 Executive Summary
+
+**MediCare** is an enterprise-grade Clinical Practice & Electronic Health Records (EHR) SaaS platform designed for multi-specialty outpatient clinics, diagnostic centers, and healthcare providers. 
+
+Modern clinical professionals spend up to **40% of their daily consultation time** navigating fragmented legacy medical interfaces, leading to physician burnout, patient queue bottlenecks, and medical billing discrepancies. MediCare solves this through:
+
+- **Unified Clinical Triage**: Streamlined patient flow tracking from check-in to consultation, diagnosis, and billing.
+- **Cognitive-Load Reduction**: High-density medical dashboards organized with progressive disclosure, reducing diagnostic review time.
+- **Financial & Insurance Transparency**: Automated insurance claims reconciliation, copay handling, and revenue reporting.
+- **Secure Multi-Role Access**: Granular permission boundaries between Chief Physicians, Resident Doctors, Nursing Staff, Lab Technicians, and Billing Accountants.
+
+---
+
+## 🖼️ High-Fidelity Design Artifacts & Production Screens
+
+### 1. Secure Role-Based Authentication & Gateway
+Multi-tier secure sign-in supporting biometric verification, role-based departmental routing (Clinical, Nursing, Admin, Finance), and HIPAA/GDPR privacy compliance notices.
+
+![Authentication & Security Gateway](screens/01-authentication.png)
+
+---
+
+### 2. Clinical Command Center & Executive Dashboard
+Real-time clinic telemetry showing active patient counts, doctor availability, appointment breakdown, daily outpatient volume, bed utilization, and emergency alert indicators.
+
+![Executive Clinical Dashboard](screens/02-clinical-dashboard.png)
+
+---
+
+### 3. Patient Journey & Clinic Operations Workflow
+Centralized OPD queue management, active encounter monitoring, vitals entry, past medical history timeline, and electronic prescriptions (e-Rx) with drug interaction warnings.
+
+![Clinic Operations & Patient Queue](screens/03-clinic-operations.png)
+
+---
+
+### 4. Healthcare Finance, Billing & Accounts
+Automated insurance claims adjudication, patient copay tracking, itemized invoice generators, multiple payment gateway integrations, and financial ledger audit trails.
+
+![Healthcare Finance & Billing](screens/04-finance-and-accounts.png)
+
+---
+
+### 5. Diagnostic Laboratory & Radiology Reports
+Structured diagnostic investigation viewer, longitudinal lab parameter tracking, automated abnormal biomarker highlights, and one-click specialist referral reports.
+
+![Diagnostic Reports & Investigation Hub](screens/05-diagnostic-reports.png)
+
+---
+
+## 🧠 Design Philosophy & Healthcare UX Principles
+
+| Principle | Implementation in MediCare |
+|:---|:---|
+| **Zero Cognitive Friction** | Clinical environments are high-stress. Critical patient metrics (vitals, allergies, emergency flags) are surfaced with persistent visual hierarchy and semantic color tokens. |
+| **Fitts's Law for Rapid Prescriptions** | Frequently prescribed dosages and test investigations are mapped to 1-click preset chips, eliminating repetitive typing for physicians. |
+| **WCAG 2.2 Level AA Accessibility** | High-contrast data grids (minimum 4.5:1 text contrast), large interactive tap targets (≥ 44×44px), and keyboard shortcuts (`Cmd/Ctrl + K` global patient search). |
+| **Audit Trails & Data Integrity** | Every prescription amendment and payment alteration requires explicit confirmation with logged timestamps. |
+
+---
+
+## 🎨 Design System & Visual Tokens
+
+- **Primary Clinical Blue (`#0284C7`)**: Communicates trust, precision, and clinical authority.
+- **Sterile Mint / Health Green (`#10B981`)**: Signals completed encounters, verified tests, and settled payments.
+- **Diagnostic Alert Amber (`#F59E0B`)**: Highlights pending approvals, insurance claims under review, and borderline biomarker results.
+- **Critical Red (`#EF4444`)**: Reserved exclusively for medical contraindications, severe allergies, and emergency room reroutes.
+- **Typography**: Inter / Plus Jakarta Sans — engineered for legibility across tabular numbers and high-density patient rosters.
+
+---
+
+## 🛠️ Tools & Deliverables
+
+- **Design Tool**: Figma (Auto-layout 5.0, Component Variants, Interactive States, Design Tokens).
+- **Deliverables**: Complete 5-screen desktop SaaS suite, clickable design prototype, typography scale, component library, and responsive design guidelines.
+- **Target Users**: Multi-specialty Clinic Owners, Chief Medical Officers (CMO), Consulting Physicians, Practice Managers, and Healthcare Billing Specialists.
+
+---
+
+<div align="center">
+  <sub>Crafted with clinical precision by <a href="https://rahaman1721.framer.website">Obaidhur Rahaman</a> © 2026</sub>
+</div>
