@@ -31,6 +31,57 @@ Modern clinical professionals spend up to **40% of their daily consultation time
 
 ---
 
+## 🏗️ System Architecture & Clinical Data Flow
+
+MediCare unifies clinical encounters, electronic health records (EHR), lab orders, and healthcare revenue cycles into a **continuous, closed-loop clinical data stream**.
+
+```mermaid
+flowchart TD
+    subgraph PatientIngestion ["🏥 Patient Ingestion & Triage"]
+        CheckIn["Reception Check-In & Identity Verification"]
+        VitalsTriage["Nurse Triage Station (BP, SpO2, Temp, Allergies)"]
+        OPDQueue["Dynamic OPD Queue Manager (Urgency Sorting)"]
+    end
+
+    subgraph ClinicalEncounter ["🩺 Physician Consultation & Diagnostic Hub"]
+        EHRTimeline["Longitudinal Electronic Health Record Timeline"]
+        PrescriptionGen["1-Click E-Prescription & Drug Interaction Check"]
+        LabOrder["Diagnostic Lab & Radiology Investigation Order"]
+    end
+
+    subgraph DiagnosticsAndLab ["🔬 Laboratory & Telemetry Workflow"]
+        SampleCollection["Barcode Specimen Tracking"]
+        AnalyzerInterface["Biomarker Analyzer Telemetry"]
+        AbnormalAlert["Automated Abnormal Biomarker Alert Engine"]
+    end
+
+    subgraph FinancialCycle ["💳 Healthcare Finance & Revenue Management"]
+        ClaimAdjudication["Insurance Policy & Pre-Authorization Check"]
+        ItemizedInvoice["Automated CPT / Consultation Billing Engine"]
+        PaymentReconciliation["Copay Gateway & Accounts Ledger"]
+    end
+
+    CheckIn --> VitalsTriage --> OPDQueue
+    OPDQueue --> EHRTimeline
+    EHRTimeline --> PrescriptionGen & LabOrder
+    
+    LabOrder --> SampleCollection --> AnalyzerInterface --> AbnormalAlert
+    AbnormalAlert --> EHRTimeline
+    
+    PrescriptionGen & LabOrder --> ClaimAdjudication --> ItemizedInvoice --> PaymentReconciliation
+```
+
+### 🔬 Clinical Data Flow & Safety Breakdown
+
+1. **Continuous Triage Synchronization**:
+   - Nurse vitals entry immediately updates the physician's active OPD queue. High-risk parameters (e.g. Systolic BP > 160 or oxygen saturation < 92%) trigger ambient crimson highlight indicators.
+2. **Physician Cognitive Offloading**:
+   - The consultation workspace auto-completes frequent drug regimens and performs instant contraindication checks against recorded patient allergies, preventing adverse drug reactions.
+3. **Closed-Loop Diagnostic & Billing Reconciliation**:
+   - Diagnostic investigation requests route straight to the laboratory station; upon result verification, findings synchronize back into the patient's encounter note while generating itemized insurance claims with zero manual billing re-entry.
+
+---
+
 ## 🖼️ High-Fidelity Design Artifacts & Production Screens
 
 ### 1. Secure Role-Based Authentication & Gateway
