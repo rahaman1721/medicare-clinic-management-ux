@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="MediCare — Healthcare EHR SaaS UX" />
+</div>
+
 # 🏥 MediCare — Next-Gen Clinic & Healthcare Operations SaaS
 
 <div align="center">
