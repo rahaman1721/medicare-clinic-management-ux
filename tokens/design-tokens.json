@@ -1,0 +1,17 @@
+{
+  "product": "MediCare Clinical EHR & Ops SaaS",
+  "theme": "light-clinical",
+  "color": {
+    "backgroundClinical": "#F8FAFC",
+    "surfaceCard": "#FFFFFF",
+    "primaryClinicalBlue": "#007ACC",
+    "triageHealthyTeal": "#10B981",
+    "criticalAlertCrimson": "#DC2626",
+    "warningAmber": "#D97706",
+    "textPrimary": "#0F172A",
+    "textSecondary": "#475569"
+  },
+  "spacing": { "baseUnit": 8, "gridGap": 16, "cardPadding": 20 },
+  "typography": { "uiFont": "Inter", "medicalCodeFont": "IBM Plex Mono" },
+  "radius": { "card": 12, "input": 8, "badge": 999 }
+}
